@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.peachfam0307_glitch.twa",
+    "sha256_cert_fingerprints": ["63:89:0D:57:D5:84:C6:9F:9F:CE:84:C4:AB:43:AE:5C:E9:52:53:B9:65:E7:4B:CF:C5:BD:1B:BD:98:EC:F6:92"]
+  }
+}]
