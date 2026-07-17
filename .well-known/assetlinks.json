@@ -1,8 +1,14 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.peachfam0307_glitch.twa",
-    "sha256_cert_fingerprints": ["63:89:0D:57:D5:84:C6:9F:9F:CE:84:C4:AB:43:AE:5C:E9:52:53:B9:65:E7:4B:CF:C5:BD:1B:BD:98:EC:F6:92"]
+
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.peachfam0307_glitch.twa",
+      "sha256_cert_fingerprints": [
+        "63:89:0D:57:D5:84:C6:9F:9F:CE:84:C4:AB:43:AE:5C:E9:52:53:B9:65:E7:4B:CF:C5:BD:1B:BD:98:EC:F6:92",
+        "28:DF:DB:74:2E:7C:67:A7:9D:F6:61:8F:C5:6F:88:82:73:95:A8:98:CE:42:BF:01:AE:06:20:98:76:29:28:4D"
+      ]
+    }
   }
-}]
+]
